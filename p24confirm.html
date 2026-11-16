@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="addData()">ADD Data</button>
+    <button onclick="removeData()">Remove Data</button>
+    <script>
+        function addData(){
+            let userResponce = confirm("Do you want to Add the Data?..")//returns true if clicked Ok (or) false if clicked cancel
+            // console.log(userResponce)
+           
+
+            if(userResponce){
+            let username = prompt("Enter the username that u want to store:")
+            let Age = +prompt("Enter the age")
+            //Add the data in local Storage if condition is true
+            localStorage.setItem("Username",username)
+            localStorage.setItem("age",Age)
+            console.log("Data Added Succesfully")
+            }
+            else{
+            console.log("Data not Added")
+            }
+        }
+
+        let removeData = () => {
+            let userResponse2 = confirm("Do you want to remove the data?")
+            
+            if(userResponse2){
+                localStorage.removeItem("Username")
+                localStorage.removeItem("age")
+                alert("Data removed")
+            }
+            else{
+                console.log("Data not removed")
+            }
+        }
+     </script>
+     <hr>
+     <!-- Prompt() -->
+      <button onclick="display()">Display</button>
+      <script>
+        function display(){
+            let data = prompt("Enter the Name :")
+            console.log(data,typeof data)
+        }
+      </script>
+
+    </body>
+</html>

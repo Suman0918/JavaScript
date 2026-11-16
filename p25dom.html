@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- getElementById() -->
+     <h1 onclick="change()" id="h1">PYSPIDERS</h1>
+     <script>
+        function change(){
+            // fething the element 
+            let h1 = document.getElementById("h1")
+
+            // accessing the HTML element using console
+            console.log(h1)
+            
+            // accessing the content of the h1
+            console.log(h1.textContent)
+            
+            // Styling the h1 element with the help of JS
+            h1.style.color = "blue"
+        }
+     </script>
+    
+</body>
+</html>

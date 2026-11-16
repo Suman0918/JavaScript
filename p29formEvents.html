@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- oninput,onblur,onfocus,onchange,onsubmit -->
+     <form action="">
+        <fieldset>
+            <label for="">Enter the UserName :</label>
+            <input type="text" id="inpEle" oninput="getUserName()" onfocus="showPlaceholder1()" onblur="removePlaceholder()">
+        <br> <br>
+            <label for="">Enter the Password :</label>
+            <input type="text" name="" id="passEle" onfocus="showPlaceholder2()" onblur="removePlaceholder()">
+        
+        </fieldset>
+     </form>
+     <script>
+        let userEle = document.querySelector("#inpEle")
+        let passEle = document.querySelector("#passEle")
+
+        let getUserName = () => {
+            console.log("UserName:",inpEle.Value)
+        }
+
+        let showPlaceholder1 = () => {
+            userEle.setAttribute("placeholder","Username")
+        }
+
+        let showPlaceholder2 = () => {
+            passEle.setAttribute("placeholder","Password")
+        }
+
+        let removePlaceholder = () => {
+            userEle.removeAttribute("placeholder")
+            passEle.removeAttribute("placeholder")
+        }
+    </script>
+
+    <!-- onsubmit -->
+     <form action="" onsubmit="getUserData(event)">
+        <fieldset>
+            <input type="text" name="login" id="" placeholder="Username">
+            <input type="password" name="login" id="" placeholder="Password">
+
+            <button type="submit">Submit</button>
+        </fieldset>
+     </form>
+
+     <script>
+        let data = document.getElementsByName("login")
+        let getUserData = (event) => {
+            // preventDefault() is used to avoid the unnecessary refresh
+            event.preventDefault()
+
+            for(let i = 0 ; i < data.lenght ;i++){
+                console.log(data[i].value)
+            }
+        }
+     </script>
+
+    
+</body>
+</html>

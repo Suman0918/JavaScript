@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main">
+        <h1>PYSPIDERS - 1</h1>
+        <h1>PYSPIDERS - 2</h1>
+        <h1>PYSPIDERS - 3</h1>
+        <h1>PYSPIDERS - 4</h1>
+    </div>
+    <button onclick="getEle()">Fetch</button>
+
+    <script>
+        function getEle(){
+            let headEle = document.querySelector(".main>h1") //can fetch ele by id,classname,tagname,combinators 
+            // but can only fecth the first occurance of similar elements
+            console.log(headEle)
+
+            let headElems = document.querySelectorAll(".main>h1")
+            console.log(headElems) //Returns all element descendants of node that match selectors.
+            //To fetch the Values of nodelist(array)
+            for(let i of headElems){
+                console.log(i)
+            }
+
+        }
+
+    </script>
+</body>
+</html>

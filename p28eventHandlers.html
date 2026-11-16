@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="h1" onclick="welcome()" ondblclick="welcome2()">Hello Welcome to JS</h1>
+
+    <script>
+        // Fethcing the element
+        let h1 = document.querySelector("#h1")
+        
+        function welcome(){
+            // Changing the content
+            h1.textContent = "Welcome to DOM" // 1 mouse click
+        }
+
+        function welcome2(){
+            h1.textContent = "Welcome to Event Handling" // Double Click
+        }       
+    </script>
+
+    <hr>
+
+    <!-- onmouseenter and onmouseleave -->
+     <video src="https://videos.pexels.com/video-files/27487189/12151915_1440_2560_30fps.mp4" width="400px" height="400px" 
+     id="videoEle" muted loop onmouseenter="playVideo()" onmouseleave ="pausevideo()"></video>
+
+     <script>
+        let videoEle = document.querySelector("#videoEle")
+        function playVideo(){
+            videoEle.play()
+        }
+        function pausevideo(){
+            videoEle.pause()
+        }
+     </script>
+
+     <hr>
+
+     <!-- onkeydown and onkeyup -->
+      <input type="text" id="inputEle" onkeydown="display()" onkeyup="getData()">
+
+      <script>
+        let inputEle = document.querySelector("#inputEle")
+        function display(){
+            // alert("yes u have pressed the key")
+        }
+
+        function getData(){
+            //to convert i/p value to uppercase
+            let updatedstr = inputEle.value.toUpperCase()
+            console.log(updatedstr)
+            //converting the i/p value in input field itself
+            inputEle.value = updatedstr
+        }
+      </script>
+
+</body>
+</html>
